@@ -70,7 +70,6 @@ Guys I want to upgrade this tool have things in mind...
 
 Right now, the most value in this is you guys tell me things to improve, bugs to fixes etc..
 
-Feel free to open an [issue](https://github.com/Xavi1995/n8n_execution_report/issues)
 
 This tool is not affiliated with n8n — just a side project to make auditing easier for developers.
 
